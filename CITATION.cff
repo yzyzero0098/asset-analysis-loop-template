@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this sanitized analysis-loop template, please cite it using the metadata below."
+title: "Asset Analysis Loop Template"
+type: software
+authors:
+  - family-names: "Lee"
+    given-names: "Jiyeong"
+repository-code: "https://github.com/yzyzero0098/asset-analysis-loop-template"
+abstract: "A sanitized template for synthetic asset-analysis automation loops, including normalization, feature building, scoring, ranking, and review reporting."
+license: MIT
+date-released: 2026-06-15

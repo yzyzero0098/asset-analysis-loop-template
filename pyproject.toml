@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asset-analysis-loop-template"
+version = "0.1.0"
+description = "Sanitized template for synthetic asset-analysis automation loops"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+asset-analysis-loop = "asset_analysis_loop.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
